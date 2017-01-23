@@ -1,4 +1,3 @@
-
 try:
  gruppo di istruzioni sotto test
 except:
