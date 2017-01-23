@@ -1,5 +1,5 @@
 try:
-  <gruppo di istruzioni sotto test>\n
+  <gruppo di istruzioni sotto test><br>
 except:
   <gruppo di istruzioni da eseguire in caso di errore>
 else: # opzionale viene eseguito se funziona try
