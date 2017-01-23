@@ -1,0 +1,8 @@
+try:
+  <gruppo di istruzioni sotto test>
+except:
+  <gruppo di istruzioni da eseguire in caso di errore>
+else: # opzionale viene eseguito se funziona try
+  <gruppo di istruzioni2>
+finally: # opzionale, al posto di except e viene usato come terminarore di tutte le ecezzioni
+  <gruppo di istruzioni3>
