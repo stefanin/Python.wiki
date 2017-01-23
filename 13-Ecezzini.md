@@ -1,6 +1,6 @@
-try:
+try:<br>
   <gruppo di istruzioni sotto test><br>
-except:
+except:<br>
   <gruppo di istruzioni da eseguire in caso di errore><br>
 else: # opzionale viene eseguito se funziona try
   <gruppo di istruzioni2>
