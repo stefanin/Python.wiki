@@ -1,7 +1,7 @@
 try:
   <gruppo di istruzioni sotto test><br>
 except:
-  <gruppo di istruzioni da eseguire in caso di errore>
+  <gruppo di istruzioni da eseguire in caso di errore><br>
 else: # opzionale viene eseguito se funziona try
   <gruppo di istruzioni2>
 finally: # opzionale, al posto di except e viene usato come terminarore di tutte le ecezzioni
